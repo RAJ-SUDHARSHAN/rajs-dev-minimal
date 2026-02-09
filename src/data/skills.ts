@@ -12,6 +12,9 @@ import {
   SiAmazon,
   SiDocker,
   SiKubernetes,
+  SiTerraform,
+  SiPostgresql,
+  SiRedis,
 } from "react-icons/si";
 
 export const tools = [
@@ -30,7 +33,10 @@ export const tools = [
 
   // Infrastructure & Services
   { name: "AWS", icon: SiAmazon },
+  { name: "Terraform", icon: SiTerraform },
   { name: "Docker", icon: SiDocker },
   { name: "Kubernetes", icon: SiKubernetes },
+  { name: "PostgreSQL", icon: SiPostgresql },
+  { name: "Redis", icon: SiRedis },
   { name: "Kafka", icon: SiApachekafka },
 ];
