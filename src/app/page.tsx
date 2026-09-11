@@ -10,7 +10,7 @@ import { BsCalendarWeek } from "react-icons/bs";
 const HomePage = () => {
   return (
     <main
-      className={`min-h-screen ${colors.background.primary} font-['Inter']`}
+      className={`min-h-screen ${colors.background.primary}`}
     >
       <div className="max-w-3xl mx-auto px-4 py-16">
         <ProfileHeader />
@@ -121,7 +121,7 @@ const HomePage = () => {
                 aria-label={`View project: ${project.title}`}
               >
                 <article
-                  className={`rounded-lg ${colors.background.secondary} border ${colors.border.primary} p-6 ${colors.border.hover} transition-all duration-300 h-full`}
+                  className={`rounded-lg ${colors.background.secondary} border ${colors.border.primary} p-6 ${colors.border.hover} press press-card h-full`}
                 >
                   <div className="flex items-center justify-between">
                     <h3
@@ -162,7 +162,7 @@ const HomePage = () => {
           <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="mailto:sudharshann05@gmail.com"
-              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-full ${colors.background.secondary} ${colors.text.primary} ${colors.text.hover} border ${colors.border.primary} ${colors.border.hover} transition-colors w-full sm:w-auto`}
+              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-full ${colors.background.secondary} ${colors.text.primary} ${colors.text.hover} border ${colors.border.primary} ${colors.border.hover} press w-full sm:w-auto`}
             >
               <HiMail className="w-5 h-5" />
               <span>Send Email</span>
@@ -171,7 +171,7 @@ const HomePage = () => {
               href="https://cal.com/raj-sudharshan"
               target="_blank"
               rel="noopener noreferrer"
-              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-full ${colors.background.secondary} ${colors.text.primary} ${colors.text.hover} border ${colors.border.primary} ${colors.border.hover} transition-colors w-full sm:w-auto`}
+              className={`flex items-center justify-center gap-2 px-6 py-3 rounded-full ${colors.background.secondary} ${colors.text.primary} ${colors.text.hover} border ${colors.border.primary} ${colors.border.hover} press w-full sm:w-auto`}
             >
               <BsCalendarWeek className="w-5 h-5" />
               <span>Book Call</span>
@@ -188,12 +188,6 @@ const HomePage = () => {
             <p className={`${colors.text.tertiary} ${colors.text.hover}`}>
               © {new Date().getFullYear()} Raj Sudharshan
             </p>
-            <a
-              href="/privacy"
-              className={`${colors.text.tertiary} ${colors.text.hover} transition-colors`}
-            >
-              Privacy Policy
-            </a>
           </div>
         </footer>
       </div>

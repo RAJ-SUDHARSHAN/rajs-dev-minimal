@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Apple Design §15 — default to the platform's system font. It already ships
+   optical sizing, tracking tables and legibility tuning; override only with a
+   reason. This replaces the previous Inter/Arial conflict. */
+html {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+    system-ui, sans-serif;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Apple Design §1 — feedback lives on the press, and it's instant.
+   Pointer-down, not release; 100ms so it reads as immediate. */
+.press {
+  transition: transform 100ms ease-out, color 300ms ease, border-color 300ms
+      ease, background-color 300ms ease;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.press:active {
+  transform: scale(0.97);
+}
+
+/* Large surfaces need a smaller scale delta to read as the same gesture. */
+.press-card:active {
+  transform: scale(0.985);
+}
+
+/* Apple Design §14 — reduced motion keeps the colour feedback, drops the
+   transform. Not "no feedback", a gentler non-vestibular equivalent. */
+@media (prefers-reduced-motion: reduce) {
+  .press {
+    transition: color 300ms ease, border-color 300ms ease, background-color
+        300ms ease;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  .press:active,
+  .press-card:active {
+    transform: none;
+  }
 }

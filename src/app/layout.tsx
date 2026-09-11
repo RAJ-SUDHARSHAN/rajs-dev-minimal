@@ -1,15 +1,7 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
-import CookieConsent from "@/components/CookieConsent";
-import RB2BTracking from "@/components/RB2BTracking";
 import "./globals.css";
-
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "Raj Sudharshan | Software Engineer",
@@ -65,14 +57,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={inter.className}>
+    <html lang="en">
       <head>
         <link rel="canonical" href="https://rajs.dev" />
       </head>
       <body suppressHydrationWarning>
         {children}
-        <CookieConsent />
-        <RB2BTracking />
         <SpeedInsights />
         <Analytics />
       </body>

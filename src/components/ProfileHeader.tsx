@@ -31,7 +31,7 @@ const ProfileHeader = () => {
           <Link
             href="https://github.com/raj-sudharshan"
             target="_blank"
-            className={`bg-white rounded-md p-1 ${colors.background.hoverLink} transition-colors duration-300`}
+            className={`bg-white rounded-md p-1 ${colors.background.hoverLink} press`}
             aria-label="GitHub"
           >
             <FaGithub className="w-4 h-4 text-black" />
@@ -39,7 +39,7 @@ const ProfileHeader = () => {
           <Link
             href="https://linkedin.com/in/sudharshann05"
             target="_blank"
-            className={`bg-white rounded-md p-1 ${colors.background.hoverLink} transition-colors duration-300`}
+            className={`bg-white rounded-md p-1 ${colors.background.hoverLink} press`}
             aria-label="LinkedIn"
           >
             <FaLinkedinIn className="w-4 h-4 text-black" />
